@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 龙马 - 个人主页
 
-## Getting Started
+现代化的个人主页项目，使用 Next.js 16 + React 19 + Tailwind CSS 4 构建。
 
-First, run the development server:
+## 技术栈
+
+- **Next.js 16** - React 框架，支持服务端渲染和静态生成
+- **React 19** - 最新的 React 版本
+- **Tailwind CSS 4** - 原子化 CSS 框架
+- **TypeScript** - 类型安全的 JavaScript
+- **Geist Font** - 现代化字体
+
+## 功能特性
+
+- 响应式设计，适配各种设备
+- 深色模式支持
+- 现代化的渐变色设计
+- 平滑滚动和交互动画
+- SEO 优化
+- 静态页面生成，极快的加载速度
+
+## 开始使用
+
+### 安装依赖
+
+```bash
+npm install
+```
+
+### 启动开发服务器
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+在浏览器中打开 [http://localhost:3000](http://localhost:3000) 查看效果。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 构建生产版本
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### 运行生产版本
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 项目结构
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+homepage_lm/
+├── app/
+│   ├── page.tsx        # 主页面
+│   ├── layout.tsx      # 根布局
+│   └── globals.css     # 全局样式
+├── public/             # 静态资源
+├── package.json        # 项目配置
+└── README.md          # 项目说明
+```
 
-## Deploy on Vercel
+## 自定义内容
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+要修改个人信息，请编辑 [app/page.tsx](app/page.tsx) 文件。
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 部署
+
+推荐使用 [Vercel](https://vercel.com) 进行部署：
+
+1. 将代码推送到 GitHub
+2. 在 Vercel 中导入项目
+3. Vercel 会自动检测 Next.js 并完成部署
+
+其他部署选项：
+- [Netlify](https://www.netlify.com/)
+- [Railway](https://railway.app/)
+- 任何支持 Node.js 的云平台
+
+## 了解更多
+
+- [Next.js 文档](https://nextjs.org/docs)
+- [Tailwind CSS 文档](https://tailwindcss.com/docs)
+- [React 文档](https://react.dev/)
